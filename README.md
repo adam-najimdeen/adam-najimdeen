@@ -1,0 +1,44 @@
+# Hi, I'm Adam Najimdeen 👋
+
+**Data Analyst & AI Builder** pursuing dual degrees in **Mathematics** (University of Ibadan) and **Computer Science** (University of the People). I build **SQL, Python, and LLM-powered data systems**—and I'm working toward **Machine Learning Engineering** and graduate research in Data Science / ML.
+
+- 🔭 **Currently building:** End-to-end Data Analytics (SQL + Python + Power BI) and Machine Learning projects alongside **DataChat AI**
+- 📚 **Currently studying:** B.Sc. Mathematics (entering 300L, Feb 2027) · B.Sc. Computer Science (UoPeople) · DataCamp Data Scientist track
+- 🏆 **Recent credentials:** DataCamp **SQL Associate** · ATII **AI Data Annotation & Evaluation (98% A+)**
+- 💼 **Open to:** Data Analyst, Data Science & AI/ML Internships (remote global & Nigeria)
+- 🌐 **Portfolio:** [najimdeen-adam-portfolio.netlify.app](https://najimdeen-adam-portfolio.netlify.app)
+- 💼 **LinkedIn:** [linkedin.com/in/adam-najimdeen-63b155458](https://www.linkedin.com/in/adam-najimdeen-63b155458)
+- ✉️ **Email:** [najimdeenadam2@gmail.com](mailto:najimdeenadam2@gmail.com)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What It Does | Stack | Links |
+|---------|--------------|-------|-------|
+| **DataChat AI** *(B2B SaaS)* | Plain-English querying for MySQL databases & Excel files with schema inspection, ID resolution, and destructive-query safety confirmations | Node.js, Express, React, n8n, OpenRouter (GPT-4o), MySQL | *Beta / Live product* |
+| **SANAD** *(Warba Bank AI Challenge 2026)* | Corporate banking underwriting & AAOIFI Shariah-compliance engine with citation-backed cross-document conflict detection | TypeScript, React, FastAPI, Google Gemini, Netlify, Railway | [Live](https://sanad-engine.netlify.app) · [Code](https://github.com/adam-najimdeen/sanad-frontend) |
+| **MediQuery AI** *(NACOS-UI-DATICAN 2026)* | Natural-language-to-SQL assistant across a 4-table hospital MySQL schema; invited to the presentation round | TypeScript, Vite, MySQL, NL-to-SQL Agent, Netlify | [Live](https://mediqueryai.netlify.app) · [Code](https://github.com/adam-najimdeen/DataMedQuery) |
+| **Portfolio Website** | Personal site featuring an interactive browser-based database query simulator | HTML5, CSS3, Vanilla JS, Netlify | [Live](https://najimdeen-adam-portfolio.netlify.app) · [Code](https://github.com/adam-najimdeen/portfolio) |
+
+---
+
+## 🧰 Core Stack
+
+- **Data & Analytics:** SQL · MySQL · Python (`pandas`, `numpy`) · Power BI · Microsoft Excel
+- **AI & LLM Systems:** Prompt Design & Agent Safety · NL-to-SQL · Google Gemini · OpenRouter (GPT-4o) · RLHF Evaluation & Multimodal QA
+- **Engineering & Deployment:** JavaScript · TypeScript · Node.js · Express.js · React · FastAPI · n8n · Git/GitHub · Netlify · Railway
+- **Math Foundations:** Linear Algebra · Real Analysis · Statistics · Numerical Analysis · Differential Equations · Actuarial Math
+
+---
+
+## 🎓 Certifications
+
+- **SQL Associate Certification** — DataCamp *(Nov 2026 · ID: `SQA0016654506118`)*
+- **AI Data Annotation & Evaluation (98% A+)** — ATII / iDice Program *(Dec 2026 · ID: `4d43af337fbccf31`)*
+- **Introduction to Python** — DataCamp *(Jul 2026 · ID: `#48,882,072`)*
+- *Upcoming (Late Jan 2027):* Data Analysis Certificate (Physical Learning Center)
+
+---
+
+*Always happy to collaborate on applied data science, NL-to-SQL systems, fintech/healthcare analytics, or open-source ML tooling.*
