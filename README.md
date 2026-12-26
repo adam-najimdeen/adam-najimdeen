@@ -16,6 +16,8 @@
 
 | Project | What It Does | Stack | Links |
 |---------|--------------|-------|-------|
+| **PayFlow Africa** *(Analytics)* | 56K-txn FinTech payments case study: SQLite CTE/window analytics, hypothesis tests, Aug 2026 outage detection, live-formula Excel KPI report & Power BI star schema | SQL, SQLite, Python, SciPy, Excel, Power BI | [Code](https://github.com/adam-najimdeen/fintech-payments-sql-powerbi) |
+| **Credit Risk PD & Expected Loss** *(ML)* | 20K-loan probability of default & $EL = PD \times LGD \times EAD$ engine: zero-leakage CV, OOF Platt scaling (`ECE=0.0168`), profit cutoff (`+$68.8K` lift) & FastAPI scoring | Python, scikit-learn, FastAPI, Pydantic, pytest | [Code](https://github.com/adam-najimdeen/machine-learning) |
 | **DataChat AI** *(B2B SaaS)* | Plain-English querying for MySQL databases & Excel files with schema inspection, ID resolution, and destructive-query safety confirmations | Node.js, Express, React, n8n, OpenRouter (GPT-4o), MySQL | *Beta / Live product* |
 | **SANAD** *(Warba Bank AI Challenge 2026)* | Corporate banking underwriting & AAOIFI Shariah-compliance engine with citation-backed cross-document conflict detection | TypeScript, React, FastAPI, Google Gemini, Netlify, Railway | [Live](https://sanad-engine.netlify.app) · [Code](https://github.com/adam-najimdeen/sanad-frontend) |
 | **MediQuery AI** *(NACOS-UI-DATICAN 2026)* | Natural-language-to-SQL assistant across a 4-table hospital MySQL schema; invited to the presentation round | TypeScript, Vite, MySQL, NL-to-SQL Agent, Netlify | [Live](https://mediqueryai.netlify.app) · [Code](https://github.com/adam-najimdeen/DataMedQuery) |
