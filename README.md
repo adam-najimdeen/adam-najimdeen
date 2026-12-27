@@ -3,7 +3,7 @@
 **Data Analyst & AI Builder** pursuing dual degrees in **Mathematics** (University of Ibadan) and **Computer Science** (University of the People). I build **SQL, Python, and LLM-powered data systems**—and I'm working toward **Machine Learning Engineering** and graduate research in Data Science / ML.
 
 - 🔭 **Currently building:** End-to-end Data Analytics (SQL + Python + Power BI) and Machine Learning projects alongside **DataChat AI**
-- 📚 **Currently studying:** B.Sc. Mathematics (entering 300L, Feb 2027) · B.Sc. Computer Science (UoPeople) · DataCamp Data Scientist track
+- 📚 **Currently studying:** B.Sc. Mathematics (University of Ibadan) · B.Sc. Computer Science (UoPeople) · DataCamp Data Scientist track
 - 🏆 **Recent credentials:** DataCamp **Associate Data Scientist** & **SQL Associate** · ATII **AI Data Annotation & Evaluation (98% A+)**
 - 💼 **Open to:** Data Analyst, Data Science & AI/ML Internships (remote global & Nigeria)
 - 🌐 **Portfolio:** [najimdeen-adam-portfolio.netlify.app](https://najimdeen-adam-portfolio.netlify.app)
