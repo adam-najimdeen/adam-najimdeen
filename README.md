@@ -4,7 +4,7 @@
 
 - 🔭 **Currently building:** End-to-end Data Analytics (SQL + Python + Power BI) and Machine Learning projects alongside **DataChat AI**
 - 📚 **Currently studying:** B.Sc. Mathematics (entering 300L, Feb 2027) · B.Sc. Computer Science (UoPeople) · DataCamp Data Scientist track
-- 🏆 **Recent credentials:** DataCamp **SQL Associate** · ATII **AI Data Annotation & Evaluation (98% A+)**
+- 🏆 **Recent credentials:** DataCamp **Associate Data Scientist** & **SQL Associate** · ATII **AI Data Annotation & Evaluation (98% A+)**
 - 💼 **Open to:** Data Analyst, Data Science & AI/ML Internships (remote global & Nigeria)
 - 🌐 **Portfolio:** [najimdeen-adam-portfolio.netlify.app](https://najimdeen-adam-portfolio.netlify.app)
 - 💼 **LinkedIn:** [linkedin.com/in/adam-najimdeen-63b155458](https://www.linkedin.com/in/adam-najimdeen-63b155458)
@@ -37,9 +37,10 @@
 
 ## 🎓 Certifications
 
-- **SQL Associate Certification** — DataCamp *(Nov 2026 · ID: `SQA0016654506118`)*
+- **Associate Data Scientist Certification** — DataCamp *(Dec 2026 · ID: `DSA0017245998655`)*
 - **AI Data Annotation & Evaluation (98% A+)** — ATII / iDice Program *(Dec 2026 · ID: `4d43af337fbccf31`)*
-- **Introduction to Python** — DataCamp *(Jul 2026 · ID: `#48,882,072`)*
+- **SQL Associate Certification** — DataCamp *(Nov 2026 · ID: `SQA0016654506118`)*
+- **Data Communication Concepts** — DataCamp *(Dec 2026 · ID: `#51,534,189`)*
 - *Upcoming (Late Jan 2027):* Data Analysis Certificate (Physical Learning Center)
 
 ---
