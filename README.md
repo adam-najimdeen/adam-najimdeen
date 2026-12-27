@@ -16,6 +16,7 @@
 
 | Project | What It Does | Stack | Links |
 |---------|--------------|-------|-------|
+| **Ibadan Microgrid Forecasting** *(Climate ML)* | 17.5K-hr solar PV forecasting (`HistGBM` vs **PyTorch MLP**), Split Conformal 90% uncertainty (`90.3%` cov.) & `13/13` inverter fault detection (`0` FP, `8.84 MWh` / `6.4t CO₂`) | Python, PyTorch, scikit-learn, Conformal Prediction | [Code](https://github.com/adam-najimdeen/climate-energy-forecasting-ml) |
 | **PayFlow Africa** *(Analytics)* | 56K-txn FinTech payments case study: SQLite CTE/window analytics, hypothesis tests, Aug 2026 outage detection, live-formula Excel KPI report & Power BI star schema | SQL, SQLite, Python, SciPy, Excel, Power BI | [Code](https://github.com/adam-najimdeen/fintech-payments-sql-powerbi) |
 | **Credit Risk PD & Expected Loss** *(ML)* | 20K-loan probability of default & $EL = PD \times LGD \times EAD$ engine: zero-leakage CV, OOF Platt scaling (`ECE=0.0168`), profit cutoff (`+$68.8K` lift) & FastAPI scoring | Python, scikit-learn, FastAPI, Pydantic, pytest | [Code](https://github.com/adam-najimdeen/machine-learning) |
 | **DataChat AI** *(B2B SaaS)* | Plain-English querying for MySQL databases & Excel files with schema inspection, ID resolution, and destructive-query safety confirmations | Node.js, Express, React, n8n, OpenRouter (GPT-4o), MySQL | *Beta / Live product* |
