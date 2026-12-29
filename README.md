@@ -8,6 +8,7 @@
 - 💼 **Open to:** Data Analyst, Data Science & AI/ML Internships (remote global & Nigeria)
 - 🌐 **Portfolio:** [najimdeen-adam-portfolio.netlify.app](https://najimdeen-adam-portfolio.netlify.app)
 - 💼 **LinkedIn:** [linkedin.com/in/adam-najimdeen-63b155458](https://www.linkedin.com/in/adam-najimdeen-63b155458)
+- ✍️ **Medium:** [medium.com/@adamnajimdeen](https://medium.com/@adamnajimdeen)
 - ✉️ **Email:** [najimdeenadam2@gmail.com](mailto:najimdeenadam2@gmail.com)
 
 ---
@@ -16,7 +17,7 @@
 
 | Project | What It Does | Stack | Links |
 |---------|--------------|-------|-------|
-| **Causal Inference, Experimentation & Uplift ML** *(Flagship DS)* | 64K-customer Hillstrom RCT: SRM/SMD audit, cross-fitted CUPED, 1,000-trial A/A peeking vs O'Brien-Fleming (`21.0% → 5.0%`), AIPW confounding recovery (`+53.8%` bias → `+0.8%`), S/T/X/DR-Learners (`Qini +104.1`, `p=0.0196`), profit curves & 3-arm IPW FastAPI | Python, scikit-learn, SciPy, FastAPI, Jupyter, pytest | [Code](https://github.com/adam-najimdeen/causal-experimentation-uplift-ml) |
+| **Causal Inference, Experimentation & Uplift ML** *(Flagship DS)* | 64K-customer Hillstrom RCT: SRM/SMD audit, cross-fitted CUPED, 1,000-trial A/A peeking vs O'Brien-Fleming (`21.0% → 5.0%`), AIPW confounding recovery (`+53.8%` bias → `+0.8%`), S/T/X/DR-Learners (`Qini +104.1`, `p=0.0196`), profit curves & 3-arm IPW FastAPI | Python, scikit-learn, SciPy, FastAPI, Jupyter, pytest | [Code](https://github.com/adam-najimdeen/causal-experimentation-uplift-ml) · [Essay](https://medium.com/@adamnajimdeen/when-prediction-fails-decision-making-an-empirical-study-of-experimentation-doubly-robust-68fcdc6c26b4) |
 | **Ibadan Microgrid Forecasting** *(Climate ML)* | 17.5K-hr solar PV forecasting (`HistGBM` vs **PyTorch MLP**), Split Conformal 90% uncertainty (`90.3%` cov.) & `13/13` inverter fault detection (`0` FP, `8.84 MWh` / `6.4t CO₂`) | Python, PyTorch, scikit-learn, Conformal Prediction | [Code](https://github.com/adam-najimdeen/climate-energy-forecasting-ml) |
 | **PayFlow Africa** *(Analytics)* | 56K-txn FinTech payments case study: SQLite CTE/window analytics, hypothesis tests, Aug 2026 outage detection, live-formula Excel KPI report & Power BI star schema | SQL, SQLite, Python, SciPy, Excel, Power BI | [Code](https://github.com/adam-najimdeen/fintech-payments-sql-powerbi) |
 | **Credit Risk PD & Expected Loss** *(ML)* | 20K-loan probability of default & $EL = PD \times LGD \times EAD$ engine: zero-leakage CV, OOF Platt scaling (`ECE=0.0168`), profit cutoff (`+$68.8K` lift) & FastAPI scoring | Python, scikit-learn, FastAPI, Pydantic, pytest | [Code](https://github.com/adam-najimdeen/machine-learning) |
